@@ -1,0 +1,123 @@
+/* Main styling for CyberSec AI Reporter */
+.main-header {
+    font-size: 3rem;
+    color: #1f77b4;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.incident-card {
+    padding: 1.5rem;
+    border-radius: 10px;
+    border-left: 5px solid #ff4b4b;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    margin: 1rem 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.incident-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.severity-critical {
+    border-left-color: #dc3545;
+    background: linear-gradient(135deg, #ffe6e6 0%, #ffcccc 100%);
+}
+
+.severity-high {
+    border-left-color: #fd7e14;
+    background: linear-gradient(135deg, #fff3e6 0%, #ffe0cc 100%);
+}
+
+.severity-medium {
+    border-left-color: #ffc107;
+    background: linear-gradient(135deg, #fff9e6 0%, #fff2cc 100%);
+}
+
+.severity-low {
+    border-left-color: #28a745;
+    background: linear-gradient(135deg, #e6f4ea 0%, #cce8d6 100%);
+}
+
+.metric-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.stButton>button {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem 1.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.stButton>button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar .sidebar-content {
+    background: linear-gradient(180deg, #2c3e50 0%, #3498db 100%);
+    color: white;
+}
+
+/* Tab styling */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 2px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    height: 50px;
+    white-space: pre-wrap;
+    background-color: #f0f2f6;
+    border-radius: 4px 4px 0px 0px;
+    gap: 1px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: #1f77b4;
+    color: white;
+}
+
+/* Dataframe styling */
+.dataframe {
+    border: 1px solid #e1e4e8;
+    border-radius: 8px;
+}
+
+/* Success/Error messages */
+.stAlert {
+    border-radius: 8px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}

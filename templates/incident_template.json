@@ -1,0 +1,42 @@
+{
+  "report_structure": {
+    "executive_summary": {
+      "purpose": "Brief overview for management",
+      "sections": ["Incident Overview", "Business Impact", "Key Findings", "Immediate Actions"]
+    },
+    "technical_analysis": {
+      "purpose": "Detailed technical investigation",
+      "sections": ["Timeline", "IOCs", "Attack Vectors", "Affected Systems", "Log Analysis"]
+    },
+    "containment_remediation": {
+      "purpose": "Response and recovery actions",
+      "sections": ["Immediate Containment", "Eradication Steps", "Recovery Procedures", "Validation"]
+    },
+    "lessons_learned": {
+      "purpose": "Improvement recommendations",
+      "sections": ["Root Cause Analysis", "Gaps Identified", "Strategic Recommendations", "Training Needs"]
+    }
+  },
+  "severity_matrix": {
+    "critical": {
+      "response_time": "Immediate",
+      "escalation": "CISO & Management",
+      "reporting": "Regulatory bodies if required"
+    },
+    "high": {
+      "response_time": "Within 2 hours",
+      "escalation": "Security Team Lead",
+      "reporting": "Internal management"
+    },
+    "medium": {
+      "response_time": "Within 24 hours", 
+      "escalation": "Team Lead",
+      "reporting": "Department head"
+    },
+    "low": {
+      "response_time": "Within 72 hours",
+      "escalation": "None",
+      "reporting": "Team documentation"
+    }
+  }
+}

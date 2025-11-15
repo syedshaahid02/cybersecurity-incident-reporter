@@ -1,0 +1,44 @@
+{
+  "malware_incident": {
+    "timestamp": "2024-01-15T14:23:45Z",
+    "event_type": "malware_detection",
+    "severity": "high",
+    "source_ip": "192.168.1.105",
+    "destination_ip": "external-ip-address",
+    "user": "jsmith@company.com",
+    "system": "workstation-finance-03",
+    "process": "suspicious_process.exe",
+    "file_path": "C:\\Users\\jsmith\\AppData\\Local\\Temp\\malware_file.exe",
+    "detection_method": "EDR Signature",
+    "iocs": [
+      "MD5: 5d41402abc4b2a76b9719d911017c592",
+      "SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "Network Beacon: malicious-domain.com"
+    ],
+    "actions_taken": ["Process terminated", "Network blocked", "System isolated"]
+  },
+  "phishing_incident": {
+    "timestamp": "2024-01-15T09:15:30Z", 
+    "event_type": "phishing_attempt",
+    "severity": "medium",
+    "source_email": "fake-sender@phishing-domain.com",
+    "target_email": "employee@company.com",
+    "subject": "Urgent: Password Reset Required Immediately",
+    "attachments": ["fake_invoice.pdf"],
+    "links": ["http://malicious-site.com/login"],
+    "user_actions": ["Reported via email plugin", "No credentials entered"],
+    "preventive_actions": ["Email quarantined", "URL blocked", "User notified"]
+  },
+  "unauthorized_access": {
+    "timestamp": "2024-01-14T22:45:12Z",
+    "event_type": "failed_login_attempts", 
+    "severity": "high",
+    "source_ip": "203.0.113.45",
+    "target_system": "vpn-gateway.company.com",
+    "username_attempted": "admin",
+    "failed_attempts": 15,
+    "time_window": "5 minutes",
+    "geo_location": "Unknown/Proxy",
+    "response_actions": ["IP blocked", "Alert triggered", "SOC notified"]
+  }
+}

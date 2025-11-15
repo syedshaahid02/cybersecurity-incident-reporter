@@ -1,0 +1,56 @@
+{
+  "ioc_database": {
+    "malicious_ips": [
+      "203.0.113.45",
+      "198.51.100.23", 
+      "192.0.2.156"
+    ],
+    "malicious_domains": [
+      "malicious-domain.com",
+      "phishing-site.net",
+      "command-control.org"
+    ],
+    "file_hashes": {
+      "malware_md5": [
+        "5d41402abc4b2a76b9719d911017c592",
+        "098f6bcd4621d373cade4e832627b4f6"
+      ],
+      "malware_sha256": [
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      ]
+    }
+  },
+  "attack_patterns": {
+    "phishing_indicators": [
+      "Urgent action required language",
+      "Suspicious sender domains", 
+      "Mismatched URLs",
+      "Unexpected attachments"
+    ],
+    "malware_indicators": [
+      "Unusual process behavior",
+      "Network beaconing activity",
+      "Registry modifications",
+      "Suspicious file locations"
+    ],
+    "lateral_movement_indicators": [
+      "Multiple failed login attempts",
+      "Unusual access patterns", 
+      "Privilege escalation attempts",
+      "Abnormal service creation"
+    ]
+  },
+  "mitre_attck_mapping": {
+    "TA0001": "Initial Access",
+    "TA0002": "Execution", 
+    "TA0003": "Persistence",
+    "TA0004": "Privilege Escalation",
+    "TA0005": "Defense Evasion",
+    "TA0006": "Credential Access",
+    "TA0007": "Discovery",
+    "TA0008": "Lateral Movement",
+    "TA0009": "Collection",
+    "TA0011": "Command and Control",
+    "TA0010": "Exfiltration"
+  }
+}

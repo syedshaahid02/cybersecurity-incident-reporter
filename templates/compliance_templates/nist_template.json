@@ -1,0 +1,25 @@
+{
+  "standard": "NIST SP 800-61",
+  "required_sections": [
+    "Incident Summary",
+    "Identification Method",
+    "Containment Strategy", 
+    "Eradication Actions",
+    "Recovery Procedures",
+    "Lessons Learned",
+    "Follow-up Actions"
+  ],
+  "timeline_requirements": {
+    "detection_time": "required",
+    "containment_time": "required", 
+    "recovery_time": "required",
+    "reporting_time": "required"
+  },
+  "data_elements": [
+    "System Categorization",
+    "Incident Categorization",
+    "Impact Assessment",
+    "Root Cause Analysis",
+    "Preventive Measures"
+  ]
+}

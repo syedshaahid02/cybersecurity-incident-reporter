@@ -1,0 +1,19 @@
+{
+  "standard": "ISO/IEC 27001:2022",
+  "mandatory_sections": [
+    "Information Security Event Description",
+    "Impact Assessment on Business",
+    "Response Actions Timeline",
+    "Evidence Preservation Details", 
+    "Communication to Stakeholders",
+    "Compliance with Security Policies",
+    "Continuous Improvement Actions"
+  ],
+  "control_references": [
+    "A.5.24 Information security incident management",
+    "A.5.25 Assessment and decision on information security events", 
+    "A.5.26 Response to information security incidents",
+    "A.5.27 Learning from information security incidents"
+  ]
+}
+

@@ -1,0 +1,20 @@
+{
+  "standard": "GDPR Article 33",
+  "notification_timeline": "72 hours",
+  "required_information": [
+    "Nature of Personal Data Breach",
+    "Categories of Data Subjects Affected",
+    "Approximate Number of Records",
+    "Data Protection Officer Contact",
+    "Likely Consequences",
+    "Measures Taken/Proposed"
+  ],
+  "documentation_requirements": [
+    "Data Breach Description",
+    "Categories of Personal Data",
+    "Number of Data Subjects Affected", 
+    "Contact Details of DPO",
+    "Consequences Description",
+    "Remedial Actions Taken"
+  ]
+}
